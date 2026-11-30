@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#10131a">
+  <title>Neon District</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game" aria-label="Neon District game canvas"></canvas>
+  <div id="vignette"></div>
+
+  <section id="hud">
+    <div id="brand">NEON DISTRICT</div>
+    <div id="mission">
+      <span class="label">現在の目標</span>
+      <strong id="objective">街を探索しよう</strong>
+      <span id="distance"></span>
+    </div>
+    <div id="stats">
+      <span id="clock">20:00</span>
+      <span id="cash">¥12,400</span>
+      <span id="wanted" title="手配レベル">★★★★★</span>
+    </div>
+  </section>
+
+  <div id="crosshair">+</div>
+  <div id="prompt"></div>
+  <div id="dialogue" role="status"></div>
+
+  <section id="mobile-controls" aria-label="タッチ操作">
+    <div id="stick"><div id="knob"></div></div>
+    <div id="action-buttons">
+      <button id="run-button" aria-label="走る">走る</button>
+      <button id="interact-button" aria-label="会話">話す</button>
+    </div>
+  </section>
+
+  <div id="start-screen">
+    <div class="panel">
+      <p class="eyebrow">BROWSER OPEN WORLD</p>
+      <h1>NEON<br>DISTRICT</h1>
+      <p>架空都市で歩き回るブラウザ版デモ。</p>
+      <button id="start-button">街へ出る</button>
+      <div class="keys">
+        <span><kbd>WASD</kbd> 移動</span>
+        <span><kbd>Shift</kbd> ダッシュ</span>
+        <span><kbd>E</kbd> 会話</span>
+        <span><kbd>Mouse</kbd> 視点</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
